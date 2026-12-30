@@ -1,0 +1,9 @@
+@"
+*.csv
+*.zip
+*.bak
+*.sql.gz
+.env
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
